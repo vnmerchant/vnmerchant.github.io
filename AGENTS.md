@@ -23,7 +23,7 @@ python run_site.py
 
 `run_site.py` serves the repository root and tries ports `8000`, `8001`, `8080`, `3000`, and `5000`. It also opens the site in a browser and serves `404.html` for missing routes.
 
-The main site pages are `index.html`, `about.html`, `projects.html`, `blog.html`, `contact.html`, and `newsletter.html`. Individual articles are under `blog/`. Shared behavior is in `site.js`; shared styling is in `style.css`, with `latex-mode.css` providing the optional LaTeX presentation mode. Keep asset paths relative because the site is also hosted below a GitHub Pages path.
+The main site pages are `index.html`, `about.html`, `projects.html`, `blog.html`, and `contact.html`. Individual articles are under `blog/`. Shared behavior is in `site.js`; shared styling is in `style.css`, with `latex-mode.css` providing the optional LaTeX presentation mode. Keep asset paths relative because the site is also hosted below a GitHub Pages path.
 
 There is no automated test suite for this branch. Validate changes by running the local server, opening the affected route(s), checking browser-console errors, and verifying that all linked images, media, scripts, and styles load. For content changes, check both the article and its listing/link in `blog.html`.
 

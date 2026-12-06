@@ -164,7 +164,6 @@ def main():
         f'- [Projects]({BASE_URL}projects.html) - Software, reverse engineering tools, and plugin projects.',
         f'- [Blog]({BASE_URL}blog.html) - Chronological archive of all articles.',
         f'- [Contact]({BASE_URL}contact.html) - Contact info and social profiles.',
-        f'- [Newsletter]({BASE_URL}newsletter.html) - Sign up for article notifications.',
         '',
         '## Articles',
         ''

@@ -8,7 +8,6 @@
 - [Projects](https://vnmerchant.github.io/projects.html) - Software, reverse engineering tools, and plugin projects.
 - [Blog](https://vnmerchant.github.io/blog.html) - Chronological archive of all articles.
 - [Contact](https://vnmerchant.github.io/contact.html) - Contact info and social profiles.
-- [Newsletter](https://vnmerchant.github.io/newsletter.html) - Sign up for article notifications.
 
 ## Articles
 
