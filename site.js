@@ -400,7 +400,6 @@
       var isIndex = location.pathname === "/" || location.pathname.endsWith("/portfolio/") || location.pathname.endsWith("index.html");
       var isContact = location.pathname.endsWith("contact.html");
       var socials = isIndex ? [
-        { label: "Email", href: "mailto:socialaccounts999@protonmail.com" },
         { label: "GitHub", href: "https://github.com/vnmerchant" },
         { label: "LinkedIn", href: "https://www.linkedin.com/in/vinayak001/" }
       ] : [];
