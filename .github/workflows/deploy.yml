@@ -1,8 +1,9 @@
 name: Deploy static content to Pages
 
 on:
-  push:
-    branches: ["main"]
+  # Pages is published from the main branch (legacy build), so this
+  # workflow is manual-only. Run it only if you switch back to the
+  # Actions build type.
   workflow_dispatch:
 
 permissions:
