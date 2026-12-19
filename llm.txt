@@ -5,7 +5,6 @@
 ## Pages
 - [Home](https://vnmerchant.github.io/index.html) - Welcome to my Homepage (Featured projects, latest updates).
 - [About Me](https://vnmerchant.github.io/about.html) - About Siddharth (NixOS, Gentoo, systems programming).
-- [Projects](https://vnmerchant.github.io/projects.html) - Software, reverse engineering tools, and plugin projects.
 - [Blog](https://vnmerchant.github.io/blog.html) - Chronological archive of all articles.
 - [Contact](https://vnmerchant.github.io/contact.html) - Contact info and social profiles.
 

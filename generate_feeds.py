@@ -161,7 +161,6 @@ def main():
         '## Pages',
         f'- [Home]({BASE_URL}index.html) - Welcome to my Homepage (Featured projects, latest updates).',
         f'- [About Me]({BASE_URL}about.html) - About Siddharth (NixOS, Gentoo, systems programming).',
-        f'- [Projects]({BASE_URL}projects.html) - Software, reverse engineering tools, and plugin projects.',
         f'- [Blog]({BASE_URL}blog.html) - Chronological archive of all articles.',
         f'- [Contact]({BASE_URL}contact.html) - Contact info and social profiles.',
         '',
